@@ -4,71 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6fab42a3-825c-4a8a-b96e-2953e34b1b30" name="Changes" comment="Added Raw Vugglerite Item">
-      <change afterPath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/block/ModBlocks.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/blockstates/polished_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/blockstates/raw_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/items/polished_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/items/raw_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/models/block/polished_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/models/block/raw_vugglerite_block.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/textures/block/polished_vugglerite_block.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/textures/block/raw_vugglerite_block.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.2.1/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.2.1/executionHistory/executionHistory.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.2.1/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.2.1/executionHistory/executionHistory.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/fileHashes.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.2.1/fileHashes/resourceHashesCache.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/Gugglerium.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/Gugglerium.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/datagen/ModModelProvider.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/datagen/ModModelProvider.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/item/ModItems.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/net/bubbles/gugglerium/item/ModItems.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/gugglerium/lang/en_us.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/gugglerium/lang/en_us.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-1.log.gz" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-2.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-3.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-4.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-5.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-6.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-6.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-11-27-7.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-11-27-7.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-4.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-5.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/latest.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/data/minecraft/random_sequences.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/data/minecraft/random_sequences.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/data/minecraft/weather.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/data/minecraft/weather.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/data/minecraft/world_clocks.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/data/minecraft/world_clocks.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/data/minecraft/raids.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.-1.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.-1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.0.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.0.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/entities/r.0.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.-1.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.-1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/poi/r.0.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.-1.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.-1.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.-1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.0.-1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.0.-1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/overworld/region/r.0.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/the_end/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/the_end/data/minecraft/raids.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/the_nether/data/minecraft/raids.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/dimensions/minecraft/the_nether/data/minecraft/raids.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/level.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/level.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/level.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/level.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/players/advancements/380df991-f603-344c-a090-369bad2a924a.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/players/advancements/380df991-f603-344c-a090-369bad2a924a.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/players/data/380df991-f603-344c-a090-369bad2a924a.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/players/data/380df991-f603-344c-a090-369bad2a924a.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/players/data/380df991-f603-344c-a090-369bad2a924a.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/players/data/380df991-f603-344c-a090-369bad2a924a.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/test world/players/stats/380df991-f603-344c-a090-369bad2a924a.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/test world/players/stats/380df991-f603-344c-a090-369bad2a924a.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/usercache.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/usercache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/Gugglerium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/Gugglerium.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/datagen/ModModelProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/datagen/ModModelProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/item/ModItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/net/bubbles/gugglerium/item/ModItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/lang/en_us.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/gugglerium/lang/en_us.json" afterDir="false" />
+    <list default="true" id="6fab42a3-825c-4a8a-b96e-2953e34b1b30" name="Changes" comment="Added Vugglerite Blocks&#10;- Added raw vuggerlite block&#10;- Added polished vuggerlite block">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,61 +76,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0497210302346824" />
-      <entry key="MS500" value="1.5486659687896216" />
-      <entry key="S2" value="1.860650857787384" />
-      <entry key="S5" value="1.9417395339887804" />
-      <entry key="S10" value="1.970433032594123" />
-      <entry key="S30" value="2.0192100886651048" />
-      <entry key="S60" value="2.5589015479362107" />
-      <entry key="M2" value="4.569446157182217" />
-      <entry key="M5" value="8.834208990681102" />
-      <entry key="M10" value="14.570229762134655" />
-      <entry key="M15" value="23.11670545195966" />
-      <entry key="M30" value="63.0044386518278" />
-      <entry key="H1" value="155.95495651247123" />
-      <entry key="H2" value="285.0472933248867" />
-      <entry key="H4" value="401.2911156340301" />
-      <entry key="D1" value="544.4974414246033" />
-      <entry key="W1" value="574.7653998106588" />
+      <entry key="MS100" value="1.0412354378105069" />
+      <entry key="MS500" value="1.6283850020685107" />
+      <entry key="S2" value="3.845311567707403" />
+      <entry key="S5" value="7.897287895190981" />
+      <entry key="S10" value="12.865274043983135" />
+      <entry key="S30" value="20.4135282115579" />
+      <entry key="S60" value="23.38341914666344" />
+      <entry key="M2" value="25.300553485671443" />
+      <entry key="M5" value="28.75805632653816" />
+      <entry key="M10" value="34.42018025940577" />
+      <entry key="M15" value="41.997216025839286" />
+      <entry key="M30" value="78.06083164944913" />
+      <entry key="H1" value="167.51299643080773" />
+      <entry key="H2" value="297.59825217324334" />
+      <entry key="H4" value="417.99553997689617" />
+      <entry key="D1" value="569.1449449465624" />
+      <entry key="W1" value="601.4100120752563" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.2581810259684297E-37" />
-      <entry key="MS500" value="4.168200739438715E-8" />
-      <entry key="S2" value="0.014288517023435959" />
-      <entry key="S5" value="0.18280785912506756" />
-      <entry key="S10" value="0.4275604654269476" />
-      <entry key="S30" value="0.7618838974771636" />
-      <entry key="S60" value="1.0259352373326946" />
-      <entry key="M2" value="1.685622780824114" />
-      <entry key="M5" value="3.248416114361512" />
-      <entry key="M10" value="5.452807680709132" />
-      <entry key="M15" value="8.1005040036065" />
-      <entry key="M30" value="17.404845701950673" />
-      <entry key="H1" value="34.57424514986616" />
-      <entry key="H2" value="54.88507054236812" />
-      <entry key="H4" value="71.44186878282277" />
-      <entry key="D1" value="90.46206269476343" />
-      <entry key="W1" value="94.33475766401384" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.038882056642042E-83" />
+      <entry key="S5" value="6.406583606697757E-34" />
+      <entry key="S10" value="2.5311236333665994E-17" />
+      <entry key="S30" value="2.969345506210778E-6" />
+      <entry key="S60" value="0.0020253771975016718" />
+      <entry key="M2" value="0.07489509514809285" />
+      <entry key="M5" value="0.9348648911222905" />
+      <entry key="M10" value="2.925221639285716" />
+      <entry key="M15" value="5.348160584635393" />
+      <entry key="M30" value="14.142180518087194" />
+      <entry key="H1" value="31.165622547504746" />
+      <entry key="H2" value="52.10936446620819" />
+      <entry key="H4" value="69.61191499978108" />
+      <entry key="D1" value="90.07168390280106" />
+      <entry key="W1" value="94.2764939666899" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.05979772562965305" />
-      <entry key="MS500" value="0.8963823022111138" />
-      <entry key="S2" value="1.635151872889212" />
-      <entry key="S5" value="1.990238418574822" />
-      <entry key="S10" value="2.3055143396984583" />
-      <entry key="S30" value="2.737903540298872" />
-      <entry key="S60" value="3.5522597902557793" />
-      <entry key="M2" value="6.219695021182267" />
-      <entry key="M5" value="12.04697817029487" />
-      <entry key="M10" value="19.9861116590775" />
-      <entry key="M15" value="31.174277667663944" />
-      <entry key="M30" value="80.35566958608706" />
-      <entry key="H1" value="190.4768540836543" />
-      <entry key="H2" value="339.8926019558342" />
-      <entry key="H4" value="472.70781570223244" />
-      <entry key="D1" value="634.9543197887576" />
-      <entry key="W1" value="669.0993883487656" />
+      <entry key="MS100" value="0.9661437433167155" />
+      <entry key="MS500" value="1.6057819103065745" />
+      <entry key="S2" value="3.800802264762097" />
+      <entry key="S5" value="7.8583253944818265" />
+      <entry key="S10" value="12.838402461014965" />
+      <entry key="S30" value="20.401808923878914" />
+      <entry key="S60" value="23.37903697201216" />
+      <entry key="M2" value="25.370569749717273" />
+      <entry key="M5" value="29.68130480098106" />
+      <entry key="M10" value="37.32490788060427" />
+      <entry key="M15" value="47.31657409533572" />
+      <entry key="M30" value="92.15921827948155" />
+      <entry key="H1" value="198.6313172990165" />
+      <entry key="H2" value="349.66980808248087" />
+      <entry key="H4" value="487.58290217400616" />
+      <entry key="D1" value="659.2114620939657" />
+      <entry key="W1" value="695.6857367057247" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -313,6 +250,7 @@
     <MESSAGE value="Heavy formatting the main mod jar (gugglerium.jar)" />
     <MESSAGE value="Added Polished Vugglerite item. Added Data Gen class for generating item json files for ease of development." />
     <MESSAGE value="Added Raw Vugglerite Item" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added Raw Vugglerite Item" />
+    <MESSAGE value="Added Vugglerite Blocks&#10;- Added raw vuggerlite block&#10;- Added polished vuggerlite block" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added Vugglerite Blocks&#10;- Added raw vuggerlite block&#10;- Added polished vuggerlite block" />
   </component>
 </project>
