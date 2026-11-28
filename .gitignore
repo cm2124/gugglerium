@@ -1,1 +1,13 @@
 /src/generated/
+/run/.cache/
+/run/config/
+/run/defaultconfigs/
+/run/downloads/
+/run/logs/
+/run/mods/
+/run/resourcepacks/
+/run/saves/
+/run/command_history.txt
+/run/options.txt
+/run/usercache.json
+/run/usernamecache.json
