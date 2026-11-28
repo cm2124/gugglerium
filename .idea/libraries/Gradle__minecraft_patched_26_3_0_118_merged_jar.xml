@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: minecraft-patched-26.3.0.118-merged.jar" external-system-id="GRADLE">
+    <ANNOTATIONS>
+      <root url="jar://$APPLICATION_PLUGINS_DIR$/Minecraft Development/lib/resources/externalAnnotations.jar!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/build/moddev/artifacts/minecraft-patched-26.3.0.118-merged.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

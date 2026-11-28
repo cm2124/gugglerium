@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.neoforged.fancymodloader:loader:12.0.17" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.neoforged.fancymodloader" artifactId="loader" version="12.0.17" baseVersion="12.0.17" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/12.0.17/839a0248253c0799f3816070abf5e2949383b45a/loader-12.0.17.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/12.0.17/437ffdaf9ecc2abc8b419e6e11b6711af8b17def/loader-12.0.17-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

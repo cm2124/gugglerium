@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.neoforged:JarJarMetadata:0.5.3" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.neoforged" artifactId="JarJarMetadata" version="0.5.3" baseVersion="0.5.3" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarMetadata/0.5.3/ff40c1cd721d07615d825c5bbf27705b2e3258ed/JarJarMetadata-0.5.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarMetadata/0.5.3/6b926644802dbe5877bc72ad506df938ddc56b31/JarJarMetadata-0.5.3-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

@@ -15,9 +15,16 @@ public class ModModelProvider extends ModelProvider {
 
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
-
         itemModels.generateFlatItem(ModItems.RAW_VUGGLERITE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.POLISHED_VUGGLERITE.get(), ModelTemplates.FLAT_ITEM);
 
+        //Generate combat item jsons.
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_BOW.get(), ModelTemplates.BOW);
+        itemModels.generateSpear(ModItems.VUGGLERITE_SPEAR.get());
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
     }
 }

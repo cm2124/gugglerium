@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: net.neoforged:srgutils:1.0.10" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.neoforged" artifactId="srgutils" version="1.0.10" baseVersion="1.0.10" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/srgutils/1.0.10/abb471237b33b19f040ada00bfbad1ec45b949b6/srgutils-1.0.10.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/srgutils/1.0.10/a919012858aa58c343a047f7c8f2f4b335c69879/srgutils-1.0.10-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/srgutils/1.0.10/52774e08c9d694b4aeaf8571ddbb510dd459a5f1/srgutils-1.0.10-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: io.github.llamalad7:mixinextras-neoforge:0.5.5" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="io.github.llamalad7" artifactId="mixinextras-neoforge" version="0.5.5" baseVersion="0.5.5" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.5.5/26f2905a37afd203c3da1d6a2e164472a7531b41/mixinextras-neoforge-0.5.5.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.5.5/e910e00bd5a68ac050739cc96584724929d36590/mixinextras-neoforge-0.5.5-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.github.llamalad7/mixinextras-neoforge/0.5.5/582f5ebcfc4bf285d927aa7ce0083a861e87d942/mixinextras-neoforge-0.5.5-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

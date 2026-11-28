@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.electronwill.night-config:core:3.9.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.electronwill.night-config" artifactId="core" version="3.9.0" baseVersion="3.9.0" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/core/3.9.0/29bba7ced5c9768adda06384c61fff2c33dc5e05/core-3.9.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/core/3.9.0/76b48c3a8eab035f1368d013b5ac5d67122568dc/core-3.9.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.electronwill.night-config/core/3.9.0/516d87b7e52e2ea6f89b79dc0e43532a37ef78b6/core-3.9.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
