@@ -66,8 +66,14 @@ public class Gugglerium {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
+
+        // If the active Creative Mode Tab is "Ingredients" ...
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+
+            // Add Vugglerite Ores to Creative Tab
+            event.accept(ModItems.RAW_VUGGLERITE);
             event.accept(ModItems.POLISHED_VUGGLERITE);
+
         }
     }
 

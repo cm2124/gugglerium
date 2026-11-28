@@ -5,13 +5,13 @@ net.neoforged.fml.startup.DataClient
 --assetIndex
 34
 --assetsDir
-/home/oly/.gradle/caches/neoformruntime/assets
+/home/chris/.gradle/caches/neoformruntime/assets
 
 # User Supplied Program Arguments
 --mod
 gugglerium
 --all
 --output
-/home/oly/IdeaProjects/gugglerium/src/generated/resources
+/home/chris/Repos/gugglerium/src/generated/resources
 --existing
-/home/oly/IdeaProjects/gugglerium/src/main/resources
+/home/chris/Repos/gugglerium/src/main/resources
