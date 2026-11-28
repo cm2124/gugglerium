@@ -14,6 +14,8 @@ public class ModItems {
     public static final DeferredItem<Item> POLISHED_VUGGLERITE = ITEMS.registerSimpleItem("polished_vugglerite");
 
     public static void register(IEventBus eventBus) {
+
         ITEMS.register(eventBus);
+
     }
 }

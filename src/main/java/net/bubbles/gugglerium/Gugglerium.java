@@ -1,5 +1,6 @@
 package net.bubbles.gugglerium;
 
+import net.bubbles.gugglerium.block.ModBlocks;
 import net.bubbles.gugglerium.item.ModItems;
 import org.slf4j.Logger;
 
@@ -45,7 +46,11 @@ public class Gugglerium {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        // Add Items to the Event Bus
         ModItems.register(modEventBus);
+
+        // Add Blocks to the Event Bus
+        ModBlocks.register(modEventBus);
 
 
         // Register ourselves for server and other game events we are interested in.
@@ -71,10 +76,20 @@ public class Gugglerium {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 
             // Add Vugglerite Ores to Creative Tab
-            event.accept(ModItems.RAW_VUGGLERITE);
-            event.accept(ModItems.POLISHED_VUGGLERITE);
+            event.accept( ModItems.RAW_VUGGLERITE );
+            event.accept( ModItems.POLISHED_VUGGLERITE );
 
         }
+
+        // If the active Creative Mode Tab is "Building Blocks" ...
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+
+            // Add Vugglerite Blocks to Creative Tab
+            event.accept( ModBlocks.RAW_VUGGERLITE_BLOCK );
+            event.accept( ModBlocks.POLISHED_VUGGERLITE_BLOCK );
+
+        }
+
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
