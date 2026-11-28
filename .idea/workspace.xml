@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6fab42a3-825c-4a8a-b96e-2953e34b1b30" name="Changes" comment="Added Polished Vugglerite item. Added Data Gen class for generating item json files for ease of development." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="gugglerium" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="gugglerium" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="OlyOS" />
+      </list>
+    </option>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Oly-OS&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/cm2124/gugglerium.git&quot;,
+    &quot;accountId&quot;: &quot;0fab8a00-b28d-46c4-bf9c-ee827557c740&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0078411950264496" />
+      <entry key="MS500" value="1.8995333051454801" />
+      <entry key="S2" value="6.285268550162439" />
+      <entry key="S5" value="13.022065722561704" />
+      <entry key="S10" value="19.301157753460412" />
+      <entry key="S30" value="26.678008674519987" />
+      <entry key="S60" value="29.204349649549705" />
+      <entry key="M2" value="30.946734212627323" />
+      <entry key="M5" value="38.113432709883774" />
+      <entry key="M10" value="59.57073068610582" />
+      <entry key="M15" value="83.49291919232613" />
+      <entry key="M30" value="147.71743741438206" />
+      <entry key="H1" value="225.50894255030082" />
+      <entry key="H2" value="290.50184356999375" />
+      <entry key="H4" value="333.25734302179643" />
+      <entry key="D1" value="375.6684204388962" />
+      <entry key="W1" value="383.64836942804277" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.070919868978869E-241" />
+      <entry key="S2" value="7.444184375591392E-61" />
+      <entry key="S5" value="8.886420264525934E-25" />
+      <entry key="S10" value="9.42678113915154E-13" />
+      <entry key="S30" value="9.808771642494514E-5" />
+      <entry key="S60" value="0.010539858653807362" />
+      <entry key="M2" value="0.209030419212031" />
+      <entry key="M5" value="3.5451508105209553" />
+      <entry key="M10" value="11.766535715210681" />
+      <entry key="M15" value="18.474415760392848" />
+      <entry key="M30" value="30.383781492880786" />
+      <entry key="H1" value="40.00074672522302" />
+      <entry key="H2" value="46.30926302024814" />
+      <entry key="H4" value="49.958762571740806" />
+      <entry key="D1" value="53.29698345124897" />
+      <entry key="W1" value="53.89881511962807" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9403617369536789" />
+      <entry key="MS500" value="1.8756874873573905" />
+      <entry key="S2" value="6.264580482648178" />
+      <entry key="S5" value="13.00435182802467" />
+      <entry key="S10" value="19.287969929569925" />
+      <entry key="S30" value="26.67200975015391" />
+      <entry key="S60" value="29.21084737693229" />
+      <entry key="M2" value="31.14925150222143" />
+      <entry key="M5" value="41.62968243009973" />
+      <entry key="M10" value="71.28717618008731" />
+      <entry key="M15" value="101.91235441568433" />
+      <entry key="M30" value="178.05213786049566" />
+      <entry key="H1" value="265.47527512510675" />
+      <entry key="H2" value="336.790381812604" />
+      <entry key="H4" value="383.2046761949872" />
+      <entry key="D1" value="428.9633311324217" />
+      <entry key="W1" value="437.5468840418404" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MiYgfQfo2PDEymcSJxAjWCGrkv" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Gradle./home/oly/IdeaProjects/gugglerium/build.gradle.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.gugglerium [:net.neoforged.devlaunch.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources/assets/gugglerium" />
+      <recent name="$PROJECT_DIR$/src/main/resources/assets/gugglerium/textures/item" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Client">
+    <configuration name="Client" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="gugglerium.main" />
+      <option name="PROGRAM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/clientRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/clientRunVmArgs.txt -Dfml.modFolders=gugglerium%%$PROJECT_DIR$/build/classes/java/main:gugglerium%%$PROJECT_DIR$/build/resources/main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Data" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="gugglerium.main" />
+      <option name="PROGRAM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/dataRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/dataRunVmArgs.txt -Dfml.modFolders=gugglerium%%$PROJECT_DIR$/build/classes/java/main:gugglerium%%$PROJECT_DIR$/build/resources/main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GameTestServer" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="gugglerium.main" />
+      <option name="PROGRAM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/gameTestServerRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/gameTestServerRunVmArgs.txt -Dfml.modFolders=gugglerium%%$PROJECT_DIR$/build/classes/java/main:gugglerium%%$PROJECT_DIR$/build/resources/main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Server" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="gugglerium.main" />
+      <option name="PROGRAM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/serverRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@$PROJECT_DIR$/build/moddev/serverRunVmArgs.txt -Dfml.modFolders=gugglerium%%$PROJECT_DIR$/build/classes/java/main:gugglerium%%$PROJECT_DIR$/build/resources/main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="gugglerium" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6fab42a3-825c-4a8a-b96e-2953e34b1b30" name="Changes" comment="" />
+      <created>1795834968168</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795834968168</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Added basic Forge MDK and configured mod information." />
+    <MESSAGE value="Heavy formatting the main mod jar (gugglerium.jar)" />
+    <MESSAGE value="Added Polished Vugglerite item. Added Data Gen class for generating item json files for ease of development." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added Polished Vugglerite item. Added Data Gen class for generating item json files for ease of development." />
+  </component>
+</project>

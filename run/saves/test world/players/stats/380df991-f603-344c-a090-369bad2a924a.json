@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2132,
+      "minecraft:walk_one_cm": 1989,
+      "minecraft:total_world_time": 1487,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 539,
+      "minecraft:sneak_time": 6,
+      "minecraft:play_time": 1066,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 1066,
+      "minecraft:drop": 3
+    },
+    "minecraft:dropped": {
+      "gugglerium:polished_vugglerite": 3
+    },
+    "minecraft:picked_up": {
+      "gugglerium:polished_vugglerite": 3
+    },
+    "minecraft:used": {
+      "minecraft:item_frame": 1
+    }
+  },
+  "DataVersion": 5023
+}

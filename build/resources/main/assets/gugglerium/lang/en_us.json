@@ -1,0 +1,15 @@
+{
+  "itemGroup.gugglerium": "Gugglerium",
+  "block.gugglerium.example_block": "Example Block",
+  "item.gugglerium.example_item": "Example Item",
+
+  "gugglerium.configuration.title": "Gugglerium Configs",
+  "gugglerium.configuration.section.gugglerium.common.toml": "Gugglerium Configs",
+  "gugglerium.configuration.section.gugglerium.common.toml.title": "Gugglerium Configs",
+  "gugglerium.configuration.items": "Item List",
+  "gugglerium.configuration.logDirtBlock": "Log Dirt Block",
+  "gugglerium.configuration.magicNumberIntroduction": "Magic Number Text",
+  "gugglerium.configuration.magicNumber": "Magic Number",
+
+  "item.gugglerium.polished_vugglerite": "Polished Vugglerite"
+}
