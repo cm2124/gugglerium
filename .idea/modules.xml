@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/examplemod.main.iml" filepath="$PROJECT_DIR$/.idea/modules/examplemod.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/examplemod.test.iml" filepath="$PROJECT_DIR$/.idea/modules/examplemod.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/gugglerium.main.iml" filepath="$PROJECT_DIR$/.idea/modules/gugglerium.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/gugglerium.test.iml" filepath="$PROJECT_DIR$/.idea/modules/gugglerium.test.iml" />
     </modules>
   </component>
 </project>
