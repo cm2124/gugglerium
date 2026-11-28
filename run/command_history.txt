@@ -1,0 +1,14 @@
+/gamemode survival
+/give @s arrow
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/time set minecraft:noon
+/difficulty peaceful
+/gamemode creative
+/enchant @s minecraft:aqua_affinity
+/enchant @s minecraft:infinity
+/enchant @s minecraft:power
+/enchant @s minecraft:infinity 1
+/enchant @s minecraft:efficiency 5

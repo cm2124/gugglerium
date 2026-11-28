@@ -75,6 +75,21 @@ public class Gugglerium {
             event.accept(ModItems.POLISHED_VUGGLERITE);
 
         }
+        else if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+
+            //Add Vugglerite combat items
+            event.accept(ModItems.VUGGLERITE_SWORD);
+            event.accept(ModItems.VUGGLERITE_BOW);
+            event.accept(ModItems.VUGGLERITE_SPEAR);
+        }
+        else if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+
+            //Add Vugglerite combat items
+            event.accept(ModItems.VUGGLERITE_PICKAXE);
+            event.accept(ModItems.VUGGLERITE_AXE);
+            event.accept(ModItems.VUGGLERITE_SHOVEL);
+            event.accept(ModItems.VUGGLERITE_HOE);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

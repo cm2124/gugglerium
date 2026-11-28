@@ -1,1 +1,14 @@
 /src/generated/
+/.gradle/
+/build/
+/run/config/
+/run/logs/
+/run/downloads/
+/run/.cache/
+/run/saves/
+/run/options.txt
+/run/usernamecache.json
+/run/usercache.json
+/run/defaultconfigs/
+/run/resourcepacks/
+/run/mods/
