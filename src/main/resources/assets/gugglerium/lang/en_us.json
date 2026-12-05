@@ -14,5 +14,13 @@
   "block.gugglerium.polished_vugglerite_block": "Polished Vugglerite Block",
 
   "item.gugglerium.raw_vugglerite": "Raw Vugglerite",
-  "item.gugglerium.polished_vugglerite": "Polished Vugglerite"
+  "item.gugglerium.polished_vugglerite": "Polished Vugglerite",
+
+  "item.gugglerium.vugglerite_sword": "Vugglerite Blade",
+  "item.gugglerium.vugglerite_bow": "Vugglerite Longbow",
+  "item.gugglerium.vugglerite_spear": "Vugglerite Lance",
+  "item.gugglerium.vugglerite_pickaxe": "Vugglerite Mattock",
+  "item.gugglerium.vugglerite_axe": "Vugglerite Halberd",
+  "item.gugglerium.vugglerite_shovel": "Vugglerite Spade",
+  "item.gugglerium.vugglerite_hoe": "Vugglerite Scythe"
 }

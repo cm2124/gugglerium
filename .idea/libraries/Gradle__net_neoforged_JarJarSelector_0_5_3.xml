@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: net.neoforged:JarJarSelector:0.5.3" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="net.neoforged" artifactId="JarJarSelector" version="0.5.3" baseVersion="0.5.3" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarSelector/0.5.3/6b845aab8d5c8e721b4e3cd30f97722b7f8044b1/JarJarSelector-0.5.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.neoforged/JarJarSelector/0.5.3/61622584f9975da8dfbd53ff94062c4fcaa7888e/JarJarSelector-0.5.3-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

@@ -25,5 +25,13 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube( ModBlocks.RAW_VUGGERLITE_BLOCK.get() );
         blockModels.createTrivialCube( ModBlocks.POLISHED_VUGGERLITE_BLOCK.get() );
 
+        //Generate combat item jsons.
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_SWORD.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_BOW.get(), ModelTemplates.BOW);
+        itemModels.generateSpear(ModItems.VUGGLERITE_SPEAR.get());
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_PICKAXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_AXE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_HOE.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateFlatItem(ModItems.VUGGLERITE_SHOVEL.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
     }
 }
