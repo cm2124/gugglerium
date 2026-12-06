@@ -1,1 +1,19 @@
-/run/
+# Gradle & Build Output
+.gradle/
+build/
+out/
+
+# Minecraft Client & Server Run Data
+runs/
+run/
+
+# IDE Settings & Metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.settings/
+.classpath
+.project
+.vscode/
