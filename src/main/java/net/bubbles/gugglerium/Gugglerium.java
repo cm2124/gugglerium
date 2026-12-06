@@ -1,6 +1,7 @@
 package net.bubbles.gugglerium;
 
 import net.bubbles.gugglerium.block.ModBlocks;
+import net.bubbles.gugglerium.creativemodetab.ModCreativeModTabs;
 import net.bubbles.gugglerium.item.ModItems;
 import org.slf4j.Logger;
 
@@ -45,6 +46,9 @@ public class Gugglerium {
     public Gugglerium(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+
+        // Add Mod Creative Mode Tab
+        ModCreativeModTabs.CREATIVE_MODE_TABS.register(modEventBus);
 
         // Add Items to the Event Bus
         ModItems.register(modEventBus);

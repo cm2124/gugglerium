@@ -22,5 +22,7 @@
   "item.gugglerium.vugglerite_pickaxe": "Vugglerite Mattock",
   "item.gugglerium.vugglerite_axe": "Vugglerite Halberd",
   "item.gugglerium.vugglerite_shovel": "Vugglerite Spade",
-  "item.gugglerium.vugglerite_hoe": "Vugglerite Scythe"
+  "item.gugglerium.vugglerite_hoe": "Vugglerite Scythe",
+
+  "creativemodetab.gugglerium.gugglerium_mod_tab": "GUGGLERIUM"
 }

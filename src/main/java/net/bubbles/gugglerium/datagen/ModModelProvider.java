@@ -17,11 +17,11 @@ public class ModModelProvider extends ModelProvider {
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
 
-        // Add Items
+        // Generate generic item jsons
         itemModels.generateFlatItem(ModItems.RAW_VUGGLERITE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.POLISHED_VUGGLERITE.get(), ModelTemplates.FLAT_ITEM);
 
-        // Add Blocks
+        // Generate block jsons
         blockModels.createTrivialCube( ModBlocks.RAW_VUGGERLITE_BLOCK.get() );
         blockModels.createTrivialCube( ModBlocks.POLISHED_VUGGERLITE_BLOCK.get() );
 
